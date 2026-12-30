@@ -265,6 +265,10 @@ class Instagram(Client):
         """Search places. See docs/endpoints.md for parameters."""
         return self.request("/v1/fbsearch/places", **params)
 
+    def v2_location_search(self, **params):
+        """Search Instagram places by name. See docs/endpoints.md for parameters."""
+        return self.request("/v2/location/search", **params)
+
     def v1_fbsearch_topsearch(self, **params):
         """Top search. See docs/endpoints.md for parameters."""
         return self.request("/v1/fbsearch/topsearch", **params)
@@ -372,6 +376,10 @@ class Instagram(Client):
     def v2_hashtag_medias_top(self, **params):
         """Get hashtag top medias. See docs/endpoints.md for parameters."""
         return self.request("/v2/hashtag/medias/top", **params)
+
+    def gql_hashtag_medias(self, **params):
+        """Find Instagram posts and Reels ranked by hashtag relevance. See docs/endpoints.md for parameters."""
+        return self.request("/gql/hashtag/medias", **params)
 
     def v2_hashtag_medias_recent(self, **params):
         """Get hashtag recent medias. See docs/endpoints.md for parameters."""

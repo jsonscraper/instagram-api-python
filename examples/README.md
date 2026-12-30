@@ -780,3 +780,18 @@ python examples/endpoints/v3_fbsearch_accounts.py --help
 python examples/endpoints/v3_fbsearch_places.py --help
 ```
 
+## Find Instagram posts and Reels ranked by hashtag relevance
+
+[Open the complete example](endpoints/gql_hashtag_medias.py) · `GET /gql/hashtag/medias`
+
+```sh
+python examples/endpoints/gql_hashtag_medias.py --help
+```
+
+## Search Instagram places by name
+
+[Open the complete example](endpoints/v2_location_search.py) · `GET /v2/location/search`
+
+```sh
+python examples/endpoints/v2_location_search.py --help
+```
